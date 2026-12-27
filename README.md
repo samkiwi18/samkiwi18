@@ -50,7 +50,7 @@ Applied Physics master's student at the University of Catania, studying at the i
   [e0404/matRad#942](https://github.com/e0404/matRad/pull/942)
 - **[pyRadPlan](https://github.com/e0404/pyRadPlan)**: GPU-ready Collapsed Cone Convolution engine written against the
   Array API (NumPy, CuPy, PyTorch) —
-  [pull request](https://github.com/e0404/pyRadPlan/pulls?q=is%3Apr+author%3Asamkiwi18)
+  [e0404/pyRadPlan#80](https://github.com/e0404/pyRadPlan/pull/80)
 
 ### 📌 Featured projects
 
