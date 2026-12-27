@@ -26,6 +26,7 @@ Applied Physics master's student at the University of Catania, studying at the i
 ![GATE](https://img.shields.io/badge/GATE_10-2b6cb0?style=flat)
 ![EGSnrc](https://img.shields.io/badge/EGSnrc%20%2F%20DOSXYZnrc-2b6cb0?style=flat)
 ![ROOT](https://img.shields.io/badge/ROOT-2b6cb0?style=flat)
+![matRad](https://img.shields.io/badge/matRad-2b6cb0?style=flat)
 
 **Tools**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
@@ -38,9 +39,20 @@ Applied Physics master's student at the University of Catania, studying at the i
 - **Monte Carlo dosimetry**: voxel phantoms from CT, dose kernels and S-values, validation against published data
 - **Pharmacokinetic modelling**: PBPK models, time-activity curves, time-integrated activity
 - **Medical image deep learning**: 3D segmentation and regression with SwinUNETR, uncertainty estimation, deformable image registration
+- **Dose calculation engines**: Collapsed Cone Convolution for photons, on CPU (C++) and GPU (Array API)
+- **Language models**: training transformers from scratch, from data pipeline to evaluation and release
 - **Statistics for validation**: frozen test splits, paired bootstrap, Bayesian updating
 
-### 📌 Featured project
+### 🤝 Open-source contributions
+
+- **[matRad](https://github.com/e0404/matRad)**: Collapsed Cone Convolution photon dose engine with a C++/MEX core and
+  EGSnrc-generated kernels, plus bug reports found along the way —
+  [e0404/matRad#942](https://github.com/e0404/matRad/pull/942)
+- **[pyRadPlan](https://github.com/e0404/pyRadPlan)**: GPU-ready Collapsed Cone Convolution engine written against the
+  Array API (NumPy, CuPy, PyTorch) —
+  [pull request](https://github.com/e0404/pyRadPlan/pulls?q=is%3Apr+author%3Asamkiwi18)
+
+### 📌 Featured projects
 
 **[lu177-psma-predictive-dosimetry](https://github.com/samkiwi18/lu177-psma-predictive-dosimetry)**
 Predictive dosimetry for [¹⁷⁷Lu]Lu-PSMA therapy: a virtual cohort built from public PSMA PET/CT, a PBPK model,
@@ -51,3 +63,9 @@ GATE Monte Carlo dose and a SwinUNETR network, personalised with a single post-t
 Deformable CT/CBCT registration for adaptive radiotherapy: a diffeomorphic SwinUNETR network refined per patient by
 test-time optimization, with dose recalculation in matRad and gamma/DVH validation on a public 4D-Lung case.
 `Python` `PyTorch` `MONAI` `matRad` `DICOM-RT`
+
+**[A_really_tiny_LLM](https://github.com/samkiwi18/A_really_tiny_LLM)**
+Language models trained from scratch on Colab: 30M parameters on TinyStories and 124M (GPT-2 small size) on 10B tokens
+of FineWeb-Edu, beating GPT-2 124M on HellaSwag (acc_norm 0.316 vs 0.296), then fine-tuned for chat on smol-smoltalk.
+Tested, CI-checked and released with verified weights.
+`Python` `PyTorch` `Transformers` `Colab`
